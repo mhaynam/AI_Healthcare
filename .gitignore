@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / virtualenv
+.env/
+venv/
+*.env
+
+# macOS
+.DS_Store
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# PyTorch model weights
+*.pt
+*.pth
+
+# Large dataset folder
+ds_portfolio/MURA-v1.1/
+
+# Logs
+*.log
